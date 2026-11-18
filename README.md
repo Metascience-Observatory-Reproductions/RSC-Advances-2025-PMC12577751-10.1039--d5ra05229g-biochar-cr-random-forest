@@ -12,6 +12,10 @@
 
 Duy-Khoi Nguyen, Quang-Thanh Nguyen, Van-Phuc Dinh. "Integrating artificial intelligence with kinetic studies for Cr(vi) removal using young durian fruit biochar: a random forest regressor approach". *RSC Advances* 2025, 15(49), 42238–42253. DOI: [10.1039/d5ra05229g](https://doi.org/10.1039/d5ra05229g). Europe PMC: [PMC12577751](https://europepmc.org/article/PMC/PMC12577751).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The file is the first supplementary file, `RA-015-D5RA05229G-s001.csv` (604 rows, 12 columns; copied here as the `.csv` of this repository). The paper's text describes the study as using "a Random Forest Regressor (RFR) trained on a limited set of experimental data" (Introduction). Methods 2.4 (Batch adsorption) lists the ranges studied: "solution pH (2.0–11.0), contact time (5–330 minutes), initial Cr(vi) concentration (20–140 mg L−1), adsorbent dosage (0.05–0.125 g), and ionic strength (KCl concentration: 0.05–0.40 M)", at "307 K" and "250 rpm", and "All experiments were conducted in triplicate". The Data availability statement reads: "The datasets generated and/or analyzed during the current study are available from the corresponding author on reasonable request." and "The data include experimental results on the effects of pH, adsorption time, initial Cr(vi) concentration, material mass, and ionic strength on the adsorption process". The Supplementary Information (`-s002.pdf`) refers to "Dataset S1" as the training data of a random-forest surrogate (Fig. S13).
@@ -161,7 +165,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Acknowledgements). "The study was supported by the Science and Technology Incubation Program for Youth (STIY), managed by the Youth Promotion Science and Technology Center of the Ho Chi Minh City Communist Youth Union and the Department of Science and Technology of Ho Chi Minh City, under contract number “03/2024/HĐ-KHCNT-VƯ”."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
